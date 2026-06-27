@@ -1,0 +1,117 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(101, 176, 202);
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+img{
+    max-width: 100%;
+}
+
+h1,
+h2{
+    margin-bottom: 15px;
+}
+
+
+.container{
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+#nav{
+    height: 80px;
+    width: 100%;
+    background-color: rgb(86, 91, 240);
+    color: white;
+    flex-wrap: wrap;
+}
+
+#nav .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+#nav ul{
+    display: flex;
+    list-style-type: none;
+}
+
+#nav ul li{
+    display: inline-block;
+    margin-left: 30px;
+}
+
+.logo{
+    font-size: x-large;
+    font-weight: bold;
+}
+
+#hero{
+    background-color: rgb(3, 3, 215);
+}
+
+#hero .container{
+    display: flex;
+}
+
+#hero .container .hero-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+}
+
+.hero h1{
+    font-size: 2rem;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.boxes .container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.box{
+    background-color: rgb(51, 51, 224);
+    border-radius: 20px;
+    margin: 20px 10px;
+    box-shadow: 0 3px 5px 0,0,0,0.6;
+    padding: 15px 20px;
+    width: 350px;
+    color: white;   
+}
+
+
+@media screen and (max-width: 768px) {
+    .hero .container{
+        flex-direction: column;
+        align-items: center;
+        padding-top: 20px;
+        justify-content: center;
+    }
+
+    .hero .container div{
+        text-align: center;
+    }
+    
+    .boxes .container{
+        display: block;
+    }
+}
+
+
+
+
+
+ 
